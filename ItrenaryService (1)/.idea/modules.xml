@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+<<<<<<< HEAD
+      <module fileurl="file://$PROJECT_DIR$/.idea/ItrenaryService (1).iml" filepath="$PROJECT_DIR$/.idea/ItrenaryService (1).iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/HotelService.iml" filepath="$PROJECT_DIR$/.idea/HotelService.iml" />
+>>>>>>> 9a4bb90a10bbf85109521372a5a51766ed6df0ce
+    </modules>
+  </component>
+</project>
